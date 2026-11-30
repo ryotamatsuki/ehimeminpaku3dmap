@@ -2126,5 +2126,245 @@
     ],
     "precision": "district",
     "geocode_title": "愛媛県西予市宇和町瀬戸"
+  },
+  "今治市中日吉町2-7-24": {
+    "coord": [
+      132.989441,
+      34.060577
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県今治市中日吉町二丁目７番２４号"
+  },
+  "東温市滑川甲2407": {
+    "coord": [
+      133.004807,
+      33.797611
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県東温市滑川"
+  },
+  "東温市志津川南四丁目8番地9FioreRicco111": {
+    "coord": [
+      132.874969,
+      33.799416
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県東温市志津川南四丁目８番地"
+  },
+  "今治市関前岡村甲988番地4": {
+    "coord": [
+      132.878494,
+      34.187595
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市関前岡村"
+  },
+  "鬼北町大字小松1399": {
+    "coord": [
+      132.736526,
+      33.315464
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県鬼北町小松"
+  },
+  "愛南町中泊361": {
+    "coord": [
+      132.483871,
+      32.935997
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県愛南町中泊"
+  },
+  "宇和島市石応新22番地2": {
+    "coord": [
+      132.521255,
+      33.207577
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県宇和島市石応"
+  },
+  "今治市中日吉町2丁目7-15": {
+    "coord": [
+      132.990143,
+      34.060024
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県今治市中日吉町二丁目７番１５号"
+  },
+  "愛南町御荘平城2505": {
+    "coord": [
+      132.564835,
+      32.96579
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県愛南町御荘平城２５０５番地"
+  },
+  "砥部町重光240番地Village.I105": {
+    "coord": [
+      132.785538,
+      33.784901
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県砥部町重光２４０番地"
+  },
+  "今治市上浦町井口6037": {
+    "coord": [
+      133.032791,
+      34.262272
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市上浦町井口"
+  },
+  "宇和島市保田甲653‐4": {
+    "coord": [
+      132.547577,
+      33.193222
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県宇和島市保田甲１０２７番地"
+  },
+  "今治市吉海町本庄99": {
+    "coord": [
+      133.031021,
+      34.14505
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市吉海町本庄"
+  },
+  "松山市二番町2丁目4‐1": {
+    "coord": [
+      132.770645,
+      33.839615
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市二番町二丁目４番"
+  },
+  "松山市千舟町2‐1‐3": {
+    "coord": [
+      132.772476,
+      33.836327
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市千舟町二丁目１番地"
+  },
+  "松山市北梅本町甲810番地3": {
+    "coord": [
+      132.841934,
+      33.809746
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市北梅本町甲２１５７番地"
+  },
+  "松野町目黒1534": {
+    "coord": [
+      132.672684,
+      33.179279
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松野町目黒"
+  },
+  "今治市唐子台東三丁目14ー4": {
+    "coord": [
+      133.0298,
+      34.029346
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市唐子台東三丁目１４番"
+  },
+  "松山市菅沢町甲242-1": {
+    "coord": [
+      132.811676,
+      33.906826
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市菅沢町"
+  },
+  "四国中央市川之江町宇古町下東側1247-2": {
+    "coord": [
+      133.574478,
+      34.013409
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県四国中央市川之江町"
+  },
+  "今治市宮窪町宮窪5682": {
+    "coord": [
+      133.074661,
+      34.172737
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市宮窪町宮窪"
+  },
+  "松山市御宝町138‐3": {
+    "coord": [
+      132.776871,
+      33.840992
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市御宝町"
+  },
+  "松山市正円寺1丁目7番43号": {
+    "coord": [
+      132.79483,
+      33.840855
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県松山市正円寺一丁目７番４３号"
+  },
+  "今治市石井町2丁目5-23": {
+    "coord": [
+      132.984924,
+      34.07983
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県今治市石井町二丁目５番２３号"
+  },
+  "今治市波方町波方甲1678-1": {
+    "coord": [
+      132.951569,
+      34.120247
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市波方町波方"
+  },
+  "松山市土手内209‐2": {
+    "coord": [
+      132.771606,
+      33.970516
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市土手内２０９番地"
+  },
+  "今治市菊間町浜2417番地": {
+    "coord": [
+      132.846497,
+      34.034069
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市菊間町浜２４１７番地"
+  },
+  "松山市和気町2‐862‐20": {
+    "coord": [
+      132.734283,
+      33.902004
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市和気町二丁目８６２番地"
+  },
+  "松山市祇園町6‐17": {
+    "coord": [
+      132.773651,
+      33.830723
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県松山市祇園町６番１７号"
+  },
+  "今治市波方町大浦甲1431番地4": {
+    "coord": [
+      132.963943,
+      34.113308
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県今治市波方町大浦"
   }
 }
