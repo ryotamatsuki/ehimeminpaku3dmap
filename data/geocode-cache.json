@@ -2366,5 +2366,61 @@
     ],
     "precision": "district",
     "geocode_title": "愛媛県今治市波方町大浦"
+  },
+  "松山市泊町740番地12": {
+    "coord": [
+      132.673126,
+      33.885777
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市泊町"
+  },
+  "松山市泊町740番地4": {
+    "coord": [
+      132.673126,
+      33.885777
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市泊町"
+  },
+  "松山市祝谷4丁目5‐8": {
+    "coord": [
+      132.777222,
+      33.857426
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県松山市祝谷四丁目５番８号"
+  },
+  "松山市中村4‐12‐13": {
+    "coord": [
+      132.777267,
+      33.827431
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県松山市中村四丁目１２番１３号"
+  },
+  "松山市道後姫塚22‐5": {
+    "coord": [
+      132.790421,
+      33.849579
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県松山市道後姫塚"
+  },
+  "松山市御幸2丁目6‐8": {
+    "coord": [
+      132.761139,
+      33.857304
+    ],
+    "precision": "street",
+    "geocode_title": "愛媛県松山市御幸二丁目６番８号"
+  },
+  "鬼北町奈良1510-31": {
+    "coord": [
+      132.659866,
+      33.248653
+    ],
+    "precision": "district",
+    "geocode_title": "愛媛県鬼北町奈良"
   }
 }
